@@ -6,6 +6,7 @@ import { CreateRequestView } from './views/CreateRequestView';
 import { VendorRecommendationView } from './views/VendorRecommendationView';
 import { QuoteComparisonView } from './views/QuoteComparisonView';
 import { ApprovalReviewView } from './views/ApprovalReviewView';
+import { GoodsReceiptView } from './views/GoodsReceiptView';
 import { InvoiceMatchingView } from './views/InvoiceMatchingView';
 import { ExceptionReviewView } from './views/ExceptionReviewView';
 
@@ -15,7 +16,7 @@ const VIEW_TITLES: Record<ViewType, string> = {
   vendors: "Recommended Vendors",
   rfq: "RFQ & Quote Comparison",
   contracts: "Approval & PO Generation",
-  po_lifecycle: "PO Lifecycle",
+  po_lifecycle: "Goods Receipt Capture",
   invoices: "Invoice Matching Review",
   exceptions: "Exception Review Queue"
 };
@@ -35,7 +36,7 @@ export default function App() {
             {currentView === 'vendors' && <VendorRecommendationView />}
             {currentView === 'rfq' && <QuoteComparisonView />}
             {currentView === 'contracts' && <ApprovalReviewView />}
-            {currentView === 'po_lifecycle' && <div className="text-center p-20 text-gray-400">PO Lifecycle tracking screen pending</div>}
+            {currentView === 'po_lifecycle' && <GoodsReceiptView />}
             {currentView === 'invoices' && <InvoiceMatchingView />}
             {currentView === 'exceptions' && <ExceptionReviewView />}
           </div>

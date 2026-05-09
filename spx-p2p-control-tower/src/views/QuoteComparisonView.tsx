@@ -145,7 +145,7 @@ export function QuoteComparisonView() {
         </div>
 
         {/* Evidence Preview Sidebar */}
-        <div className="w-[380px] shrink-0 bg-white rounded-xl shadow-sm border border-gray-200 flex flex-col sticky top-0 overflow-hidden h-[calc(100vh-200px)]">
+        <div className="w-[380px] shrink-0 bg-white rounded-xl shadow-sm border border-gray-200 flex flex-col sticky top-0 overflow-hidden">
           <div className="p-5 border-b border-gray-100 bg-gray-50 flex items-center gap-2">
             <Search className="w-5 h-5 text-gray-500" />
             <h3 className="font-semibold text-gray-900">Extraction Evidence</h3>
